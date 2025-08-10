@@ -1,0 +1,6 @@
+{
+    "files.associations": {
+        "random": "c",
+        "nrf_modem_lib.h": "c"
+    }
+}
